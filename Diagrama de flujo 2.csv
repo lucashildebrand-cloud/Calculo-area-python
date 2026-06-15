@@ -1,0 +1,4 @@
+﻿"""Por favor, ingrese el radio del círculo: """
+"Definir y asignar a la variable area el resultado de π * radio^2"
+"""El área del círculo con radio"""
+"Fin"
